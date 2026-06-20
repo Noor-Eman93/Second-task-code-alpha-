@@ -1,0 +1,15 @@
+quote-generator/
+├── public/              # Index.html and assets
+├── src/
+│   ├── assets/          # Background images or global icons (optional)
+│   ├── components/      # UI components
+│   │   ├── QuoteBox.js  # The main container for the quote and author
+│   │   └── Button.js    # The "New Quote" button component
+│   ├── data/
+│   │   └── quotes.js    # A dedicated file for your array of quote objects
+│   ├── styles/
+│   │   └── App.css      # Styling for the clean/minimal layout
+│   ├── App.js           # Main logic (state management and randomizer)
+│   └── index.js         # Entry point
+├── package.json
+└── README.md
